@@ -6,7 +6,7 @@
 
 ## 2. Исходные данные
 Для анализа использована выгрузка из БД индустриального партнера (**ООО «Синаптик»**) за период с **17.04.2025 по 29.09.2026**:
-* **`orders.csv`** — основная таблица заявок на покупку (**136 006 записей**, **41 240 уникальных пользователей**). Основные поля: `id`, `user_id`, `product_id`, `amount`, `status` (`paid` — 69 942, `failed` — 53 929, `pending` — 12 135), `created_at`, `updated_at`, `pre_payment`, `trial`, `period_id`, `provider_id`.
+* **orders.csv** - основная таблица заявок на покупку (**136 006 записей**, **41 240 уникальных пользователей**). Основные поля: `id`, `user_id`, `product_id`, `amount`, `status` (`paid` — 69 942, `failed` — 53 929, `pending` — 12 135), `created_at`, `updated_at`, `pre_payment`, `trial`, `period_id`, `provider_id`.
 * **`transactions.csv`** — лог платежных транзакций по заявкам.
 * **`user_blocks.csv`** — реестр заблокированных пользователей (204 блокировки, основная причина — *«Превышен лимит запросов»*).
 * **Справочники тарифов и валют:** `product.csv`, `product_periods.csv`, `payment_providers.csv`, `currency_rates.csv`.
