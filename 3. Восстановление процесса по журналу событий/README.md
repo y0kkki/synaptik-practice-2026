@@ -27,16 +27,16 @@
 ### Топ 10 сценариев прохождения процесса (фрагмент process_variants.csv)
 | Сценарий (последовательность подключений) | Количество сессий | Доля от всех сессий |
 | :--- | :---: | :---: |
-| `Free: Other_Nodes` | 60 617 | 26,36% |
-| `Free: Node_40` | 17 654 | 7,68% |
-| `Free: Node_41` | 17 441 | 7,59% |
-| `Free: Node_23` | 17 364 | 7,55% |
-| `Free: Node_35` | 16 998 | 7,39% |
-| `Free: Node_36` | 16 918 | 7,36% |
-| `Free: Node_39` | 16 877 | 7,34% |
-| `Paid: Other_Nodes` | 14 263 | 6,20% |
-| `Free: Other_Nodes -> Free: Other_Nodes` | 4 305 | 1,87% |
-| `Paid: Other_Nodes -> Paid: Other_Nodes` | 2 843 | 1,24% |
+| Free: Other_Nodes | 60 617 | 26,36% |
+| Free: Node_40 | 17 654 | 7,68% |
+| Free: Node_41 | 17 441 | 7,59% |
+| Free: Node_23 | 17 364 | 7,55% |
+| Free: Node_35`| 16 998 | 7,39% |
+| Free: Node_36 | 16 918 | 7,36% |
+| Free: Node_39 | 16 877 | 7,34% |
+| Paid: Other_Nodes | 14 263 | 6,20% |
+| Free: Other_Nodes -> Free: Other_Nodes | 4 305 | 1,87% |
+| Paid: Other_Nodes -> Paid: Other_Nodes | 2 843 | 1,24% |
 
 ### Визуализация восстановленного процесса
 ![Граф восстановленного процесса](process_graph.png)
