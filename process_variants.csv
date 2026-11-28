@@ -1,0 +1,21 @@
+trace_variant,sessions_count,share_percent
+Free: Other_Nodes,60617,26.36
+Free: Node_40,17654,7.68
+Free: Node_41,17441,7.59
+Free: Node_23,17364,7.55
+Free: Node_35,16998,7.39
+Free: Node_36,16918,7.36
+Free: Node_39,16877,7.34
+Paid: Other_Nodes,14263,6.2
+Free: Other_Nodes -> Free: Other_Nodes,4305,1.87
+Paid: Other_Nodes -> Paid: Other_Nodes,2843,1.24
+Free: Other_Nodes -> Free: Node_40,1474,0.64
+Free: Other_Nodes -> Free: Node_41,1414,0.61
+Free: Other_Nodes -> Free: Node_35,1411,0.61
+Free: Other_Nodes -> Free: Node_23,1360,0.59
+Free: Other_Nodes -> Free: Node_39,1344,0.58
+Free: Other_Nodes -> Free: Node_36,1317,0.57
+Free: Node_39 -> Free: Other_Nodes,1017,0.44
+Free: Node_36 -> Free: Other_Nodes,972,0.42
+Free: Node_35 -> Free: Other_Nodes,949,0.41
+Free: Node_40 -> Free: Other_Nodes,943,0.41
