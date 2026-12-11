@@ -9,7 +9,7 @@
 * **orders.csv** - основная таблица заявок на покупку (136006 записей, 41240 уникальных пользователей). Основные поля: id, user_id, product_id, amount, status (paid (оплачена) - 69 942, failed (ошибка оплаты) - 53929, pending (в ожидании) - 12135), created_at, updated_at, pre_payment, trial, period_id, provider_id.
 * **transactions.csv** - лог платежных транзакций по заявкам.
 * **user_blocks.csv** - реестр заблокированных пользователей (246 записей блокировки, 204 уникальных заблокированных пользователя, основная причина - превышен лимит запросов).
-* **Справочники тарифов и валют:** product.csv, product_periods.csv, payment_providers.csv, currency_rates.csv.
+* **Справочники тарифов и валют:** product.csv, product_periods.csv, payment_providers.csv, currency_rates.csv (вместе с transactions.csv) использованы на этапе изучения структуры БД, а основной расчет аномалий выполнен по таблицам orders.csv и user_blocks.csv.
 
 ## 3. Признаки и методы поиска аномалий
 Для выявления нетипичного поведения применялись правила проверки данных и машинное обучение (Isolation Forest):
